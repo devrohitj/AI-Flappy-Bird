@@ -92,10 +92,9 @@ The system successfully learns effective strategies without explicit programming
 
 ## 🛠️ Tech Stack
 
-- Python / JavaScript *(update as applicable)*  
-- Custom Flappy Bird game environment  
-- No external machine learning frameworks  
-
+- Python
+- Pygame (game environment and rendering)
+- NEAT-Python (evolving the neural networks)
 ---
 
 ## 🎯 Project Significance
