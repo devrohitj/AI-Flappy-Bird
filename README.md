@@ -1,6 +1,10 @@
 # AI-Flappy-Bird
 I made a game where AI teaches and learn itself how to play a game using NEAT Algorithm
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-2E7D32?style=for-the-badge&logo=python&logoColor=white)
+![NEAT-Python](https://img.shields.io/badge/NEAT--Python-7C3AED?style=for-the-badge)
+![Neuroevolution](https://img.shields.io/badge/Neuroevolution-F59E0B?style=for-the-badge)
 
 # 🧠 Flappy Bird AI using Neuroevolution
 
