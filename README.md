@@ -7,6 +7,8 @@
 
 An AI that teaches itself to play Flappy Bird using **NEAT** (NeuroEvolution of Augmenting Topologies). There is no training data and no hand-written strategy: a population of birds plays, the better ones reproduce, and the next generation improves.
 
+![AI playing Flappy Bird](demo.gif)
+
 ---
 
 ## 🚀 How to run
